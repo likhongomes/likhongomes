@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+### 🧰 Languages and Tools
+
+
+<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+<link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+          
+          
+
 <!--
 **likhongomes/likhongomes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
