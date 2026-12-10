@@ -397,6 +397,54 @@
           display: none;
         }
       }
+      .photo-flip {
+        display: block;
+        width: 100%;
+        aspect-ratio: 6/7;
+        perspective: 1200px;
+        background: none;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        border-radius: 22px;
+        color: inherit;
+      }
+      .photo-flip:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 6px;
+      }
+      .photo-inner {
+        display: block;
+        position: relative;
+        width: 100%;
+        height: 100%;
+        transform-style: preserve-3d;
+        transition: transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+      }
+      .photo-flip.flipped .photo-inner {
+        transform: rotateY(180deg);
+      }
+      .photo-face {
+        position: absolute;
+        inset: 0;
+        backface-visibility: hidden;
+        -webkit-backface-visibility: hidden;
+        border-radius: 22px;
+      }
+      .photo-back {
+        transform: rotateY(180deg);
+      }
+      .portrait .photo-face img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        box-sizing: border-box;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .photo-inner {
+          transition: none;
+        }
+      }
     </style>
   </head>
   <body>
@@ -438,14 +486,35 @@
           </div>
         </div>
         <figure class="portrait">
-          <img
-            src="asset/profile.JPG"
-            alt="Profile photo placeholder for Likhon Gomes"
-            width="480"
-            height="560"
-            onerror="this.src = 'asset/profile.JPG'"
-          />
-          <figcaption>Likhon Gomes · Engineer</figcaption>
+          <button
+            type="button"
+            class="photo-flip"
+            id="photoFlip"
+            aria-label="Show recent photo"
+            aria-pressed="false"
+          >
+            <span class="photo-inner"
+              ><span class="photo-face photo-front"
+                ><img
+                  src="asset/childhood.jpg"
+                  alt="Childhood photo with a computer"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'childhood-placeholder.svg';
+                  " /></span
+              ><span class="photo-face photo-back"
+                ><img
+                  src="asset/recent.jpg"
+                  alt="Recent portrait of Likhon Gomes"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'recent-placeholder.svg';
+                  " /></span
+            ></span>
+          </button>
+          <figcaption>
+            <span id="photoCaption">Where it all began</span> · Click to flip
+          </figcaption>
         </figure>
       </div>
       <section id="experience">
@@ -631,22 +700,28 @@
         </div>
         <h3 style="margin-top: 32px">Selected publications</h3>
         <div class="grid two">
-          <div class="card">
+          <a
+            class="card"
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7854961/"
+          >
             <h3>Remind Me to Remember</h3>
             <p>
               A pilot study of a novel smartphone reminder application for older
               adults with dementia and mild cognitive impairment.
             </p>
             <span class="tag">Taylor & Francis · 2020</span>
-          </div>
-          <div class="card">
+          </a>
+          <a
+            class="card"
+            href="https://pubmed.ncbi.nlm.nih.gov/32684106/"
+          >
             <h3>SmartPrompt Reminder Application</h3>
             <p>
               Improves Everyday Task Completion and Reduces Inefficient
               Behaviors.
             </p>
             <span class="tag">Oxford University Press · 2020</span>
-          </div>
+          </a>
         </div>
         <p>
           AWS Certified Solutions Architect – Associate (2021–2024; expired).
@@ -665,7 +740,7 @@
           ><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a>
         </div>
       </section>
-      <footer>© 2026 Likhon Gomes · Recycled Pixels</footer>
+      <footer>© 2026 Likhon Gomes · Built with HTML, CSS & JavaScript.</footer>
     </main>
     <script>
       const theme = document.querySelector("#theme");
@@ -698,6 +773,36 @@
             );
         }),
       );
+    </script>
+    <script>
+      (() => {
+        const card = document.getElementById("photoFlip"),
+          caption = document.getElementById("photoCaption");
+        let flipped = false;
+        function show(value) {
+          flipped = value;
+          card.classList.toggle("flipped", value);
+          card.setAttribute("aria-pressed", String(value));
+          card.setAttribute(
+            "aria-label",
+            value ? "Show childhood photo" : "Show recent photo",
+          );
+          caption.textContent = value
+            ? "Likhon Gomes · Engineer"
+            : "Where it all began";
+        }
+        let timer;
+        function start() {
+          timer = setTimeout(() => show(true), 1000);
+        }
+        if (document.readyState === "complete") start();
+        else window.addEventListener("load", start, { once: true });
+        card.addEventListener("click", () => {
+          clearTimeout(timer);
+          window.removeEventListener("load", start);
+          show(!flipped);
+        });
+      })();
     </script>
   </body>
 </html>
