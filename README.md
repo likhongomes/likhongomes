@@ -1,5 +1,25 @@
 ## Hi there 👋
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=30&duration=6000&pause=1000&color=F7F7F7&width=435&lines=About+Me%3A)](https://git.io/typing-svg)
+
+> [!IMPORTANT]
+> Hey, I'm **Likhon Gomes**!
+>
+> Hi, I'm Likhon Gomes! I'm a Cloud and Software Engineer with 6 years of professional experience and a passion for building scalable, reliable, and intelligent systems.
+> I hold a Master's degree in Machine Learning from the University of Maryland, College Park, and a Bachelor's degree in Computer Science from Temple University. My professional experience spans cloud infrastructure, distributed systems, infrastructure automation, DevOps, and software development.
+> Beyond cloud engineering, I'm passionate about artificial intelligence, machine learning, iOS development, and emerging technologies. I've contributed to academic research, co-authored two published research papers, and participated in over 14 hackathons.
+> ☁️ Cloud & Infrastructure: AWS, Kubernetes, Docker, Infrastructure as Code
+> 🤖 AI & Machine Learning: Generative AI, LLMs, RAG, MLOps
+> 💻 Software Development: Python, Java, Swift, TypeScript
+> 📱 Mobile Development: iOS, SwiftUI, UIKit
+> ⚙️ DevOps & Automation: CI/CD, GitLab, AWS CDK, CloudFormation
+> 🌱 Currently Exploring: Agentic AI, distributed systems, and intelligent infrastructure
+> 🚀 Interests: Open-source software, 3D printing, technology, and creative engineering
+> I've been fascinated by computers and technology since childhood. I enjoy understanding how things work, solving complex problems, experimenting with new technologies, and turning ideas into meaningful solutions.
+> Always curious. Always learning. Always building.
+> 
+
+
 ### 🧰 Languages and Tools
 
 <img align="left" alt="Java" width="30px" style="padding-right:10px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
