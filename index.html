@@ -1,6 +1,376 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Likhon Gomes — Cloud, Platform and Software Engineer. Enterprise infrastructure, applied machine learning and mobile development."><title>Likhon Gomes | Engineer</title><style>
-:root{--bg:#0b1018;--panel:#111a27;--ink:#eef4ff;--muted:#a3b1c5;--accent:#75e6c4;--line:#263447}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,sans-serif}a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}button{font:inherit;cursor:pointer}header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}nav{max-width:1160px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:17px 24px;gap:20px}.logo{font-weight:800;letter-spacing:-1px;font-size:23px}.logo span,.eyebrow{color:var(--accent)}.links{display:flex;gap:22px;align-items:center;font-size:13px}.wrap{max-width:1160px;margin:auto;padding:0 24px}.hero{min-height:580px;display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:50px;padding:80px 0 65px}.eyebrow{font:12px/1.5 monospace;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(52px,8vw,94px);line-height:1;letter-spacing:-.07em;margin:20px 0}h2{font-size:clamp(30px,4vw,45px);line-height:1.1;letter-spacing:-.045em;margin:12px 0 28px}h3{line-height:1.25;margin:8px 0 12px}p{color:var(--muted)}.lead{font-size:20px;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:11px 19px;font-weight:650;font-size:14px;background:var(--panel);color:var(--ink)}.primary{background:var(--accent);color:#09231d;border-color:var(--accent)}.primary:hover{color:#09231d;filter:brightness(.9)}.terminal{border:1px solid var(--line);border-radius:16px;background:var(--panel);overflow:hidden;box-shadow:0 20px 90px #0004}.bar{padding:12px 18px;border-bottom:1px solid var(--line);color:var(--muted);font:12px monospace}.dots{color:var(--accent);letter-spacing:5px;margin-right:12px}.terminal pre{white-space:pre-wrap;padding:24px;font:14px/2 monospace;margin:0;color:var(--muted)}.terminal b{color:var(--accent);font-weight:400}section{padding:80px 0;border-bottom:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:14px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:var(--accent)}.card p{font-size:14px}.tag{display:inline-block;padding:4px 9px;border:1px solid var(--line);border-radius:5px;margin:3px 3px 3px 0;font:12px monospace;color:var(--muted)}.job{display:grid;grid-template-columns:220px 1fr;gap:30px;padding:26px 0;border-top:1px solid var(--line)}.job ul{padding-left:19px;color:var(--muted)}.job li{margin:8px 0}.date{color:var(--accent);font:13px monospace}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.filter[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}.two{grid-template-columns:repeat(2,1fr)}footer{padding:30px 0;color:var(--muted);font-size:13px}.light{--bg:#f5f7fa;--panel:#fff;--ink:#172438;--muted:#526177;--accent:#087b66;--line:#d5dee8}.light .primary{color:white}.theme{background:none;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px} [hidden]{display:none!important}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:800px){.hero{grid-template-columns:1fr;gap:25px;padding:55px 0}.grid{grid-template-columns:1fr 1fr}.job{grid-template-columns:1fr;gap:8px}.links{gap:10px;flex-wrap:wrap;justify-content:flex-end}.links a:nth-child(3),.links a:nth-child(4){display:none}}@media(max-width:480px){.grid{grid-template-columns:1fr}section{padding:55px 0}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}@media print{header,.actions,.terminal,.filters,footer{display:none}body{background:white;color:black}.hero{min-height:0;padding:20px 0;display:block}section{padding:20px 0}.card,p,.job ul,.tag{color:#333}}
-</style></head><body><header><nav><a class="logo" href="#home">LG<span>.</span></a><div class="links"><a href="#experience">Experience</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a><button class="theme" id="theme" aria-label="Toggle color theme">☀</button></div></nav></header><main class="wrap" id="home"><div class="hero"><div><div class="eyebrow">Cloud / Platform / Software Engineering</div><h1>Likhon<br>Gomes<span style="color:var(--accent)">.</span></h1><p class="lead">I build reliable infrastructure, automate complex systems, and turn ideas into software.</p><p>Senior cloud engineer with 6+ years of experience and an M.S. in Applied Machine Learning. Bridging enterprise infrastructure, intelligent systems and mobile development.</p><div class="actions"><a class="btn primary" href="#work">Explore my work ↗</a><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a><button class="btn" onclick="window.print()">Print portfolio</button></div></div><div class="terminal"><div class="bar"><span class="dots">●●●</span> engineer.json</div><pre>{
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Likhon Gomes — Cloud, Platform and Software Engineer. Enterprise infrastructure, applied machine learning and mobile development."
+    />
+    <title>Likhon Gomes | Engineer</title>
+    <style>
+      :root {
+        --bg: #0b1018;
+        --panel: #111a27;
+        --ink: #eef4ff;
+        --muted: #a3b1c5;
+        --accent: #75e6c4;
+        --line: #263447;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 90px;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.65 system-ui,
+          sans-serif;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      a:hover {
+        color: var(--accent);
+      }
+      button {
+        font: inherit;
+        cursor: pointer;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: var(--bg);
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        max-width: 1160px;
+        margin: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 17px 24px;
+        gap: 20px;
+      }
+      .logo {
+        font-weight: 800;
+        letter-spacing: -1px;
+        font-size: 23px;
+      }
+      .logo span,
+      .eyebrow {
+        color: var(--accent);
+      }
+      .links {
+        display: flex;
+        gap: 22px;
+        align-items: center;
+        font-size: 13px;
+      }
+      .wrap {
+        max-width: 1160px;
+        margin: auto;
+        padding: 0 24px;
+      }
+      .hero {
+        min-height: 580px;
+        display: grid;
+        grid-template-columns: 1.35fr 1fr;
+        align-items: center;
+        gap: 50px;
+        padding: 80px 0 65px;
+      }
+      .eyebrow {
+        font: 12px/1.5 monospace;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      h1 {
+        font-size: clamp(52px, 8vw, 94px);
+        line-height: 1;
+        letter-spacing: -0.07em;
+        margin: 20px 0;
+      }
+      h2 {
+        font-size: clamp(30px, 4vw, 45px);
+        line-height: 1.1;
+        letter-spacing: -0.045em;
+        margin: 12px 0 28px;
+      }
+      h3 {
+        line-height: 1.25;
+        margin: 8px 0 12px;
+      }
+      p {
+        color: var(--muted);
+      }
+      .lead {
+        font-size: 20px;
+        max-width: 650px;
+      }
+      .actions {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .btn {
+        display: inline-block;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 11px 19px;
+        font-weight: 650;
+        font-size: 14px;
+        background: var(--panel);
+        color: var(--ink);
+      }
+      .primary {
+        background: var(--accent);
+        color: #09231d;
+        border-color: var(--accent);
+      }
+      .primary:hover {
+        color: #09231d;
+        filter: brightness(0.9);
+      }
+      .terminal {
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--panel);
+        overflow: hidden;
+        box-shadow: 0 20px 90px #0004;
+      }
+      .bar {
+        padding: 12px 18px;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+        font: 12px monospace;
+      }
+      .dots {
+        color: var(--accent);
+        letter-spacing: 5px;
+        margin-right: 12px;
+      }
+      .terminal pre {
+        white-space: pre-wrap;
+        padding: 24px;
+        font: 14px/2 monospace;
+        margin: 0;
+        color: var(--muted);
+      }
+      .terminal b {
+        color: var(--accent);
+        font-weight: 400;
+      }
+      section {
+        padding: 80px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .card {
+        padding: 25px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        transition:
+          transform 0.2s,
+          border-color 0.2s;
+      }
+      .card:hover {
+        transform: translateY(-4px);
+        border-color: var(--accent);
+      }
+      .card p {
+        font-size: 14px;
+      }
+      .tag {
+        display: inline-block;
+        padding: 4px 9px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        margin: 3px 3px 3px 0;
+        font: 12px monospace;
+        color: var(--muted);
+      }
+      .job {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: 30px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line);
+      }
+      .job ul {
+        padding-left: 19px;
+        color: var(--muted);
+      }
+      .job li {
+        margin: 8px 0;
+      }
+      .date {
+        color: var(--accent);
+        font: 13px monospace;
+      }
+      .filters {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 20px;
+      }
+      .filter[aria-pressed="true"] {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      .two {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      footer {
+        padding: 30px 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .light {
+        --bg: #f5f7fa;
+        --panel: #fff;
+        --ink: #172438;
+        --muted: #526177;
+        --accent: #087b66;
+        --line: #d5dee8;
+      }
+      .light .primary {
+        color: white;
+      }
+      .theme {
+        background: none;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 6px 10px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 4px;
+      }
+      @media (max-width: 800px) {
+        .hero {
+          grid-template-columns: 1fr;
+          gap: 25px;
+          padding: 55px 0;
+        }
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .job {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .links {
+          gap: 10px;
+          flex-wrap: wrap;
+          justify-content: flex-end;
+        }
+        .links a:nth-child(3),
+        .links a:nth-child(4) {
+          display: none;
+        }
+      }
+      @media (max-width: 480px) {
+        .grid {
+          grid-template-columns: 1fr;
+        }
+        section {
+          padding: 55px 0;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto !important;
+          transition: none !important;
+        }
+      }
+      @media print {
+        header,
+        .actions,
+        .terminal,
+        .filters,
+        footer {
+          display: none;
+        }
+        body {
+          background: white;
+          color: black;
+        }
+        .hero {
+          min-height: 0;
+          padding: 20px 0;
+          display: block;
+        }
+        section {
+          padding: 20px 0;
+        }
+        .card,
+        p,
+        .job ul,
+        .tag {
+          color: #333;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="#home">LG<span>.</span></a>
+        <div class="links">
+          <a href="#experience">Experience</a><a href="#work">Work</a
+          ><a href="#skills">Skills</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a
+          ><button class="theme" id="theme" aria-label="Toggle color theme">
+            ☀
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap" id="home">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Cloud / Platform / Software Engineering</div>
+          <h1>Likhon<br />Gomes<span style="color: var(--accent)">.</span></h1>
+          <p class="lead">
+            I build reliable infrastructure, automate complex systems, and turn
+            ideas into software.
+          </p>
+          <p>
+            Senior cloud engineer with 6+ years of experience and an M.S. in
+            Applied Machine Learning. Bridging enterprise infrastructure,
+            intelligent systems and mobile development.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore my work ↗</a
+            ><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a
+            ><button class="btn" onclick="window.print()">
+              Print portfolio
+            </button>
+          </div>
+        </div>
+        <div class="terminal">
+          <div class="bar"><span class="dots">●●●</span> engineer.json</div>
+          <pre>
+{
   <b>"name"</b>: "Likhon Gomes",
   <b>"focus"</b>: [
     "Cloud Infrastructure",
@@ -10,7 +380,260 @@
   <b>"languages"</b>: ["Python", "Swift",
     "TypeScript", "Java"],
   <b>"approach"</b>: "Automate. Scale. Improve."
-}</pre></div></div><section id="experience"><div class="eyebrow">01 / Career</div><h2>Professional experience</h2><div class="job"><div class="date">Jun 2020 — Present</div><div><h3>Senior Cloud Engineer · Platform & Infrastructure</h3><p>Lincoln Financial Group</p><ul><li>Built automated AWS Config guardrails and remediation workflows across 300+ accounts.</li><li>Reduced Landing Zone regression testing from several hours to under one hour.</li><li>Developed reusable AWS CDK constructs and GitLab CI/CD pipelines for CloudFormation deployments.</li><li>Centralized CloudWatch logs in Splunk using Kinesis Data Firehose and enabled cost anomaly detection across Landing Zone accounts.</li><li>Automated post-patch reboots across 1,000+ EC2 instances and supported production incident response.</li></ul></div></div><div class="job"><div class="date">Aug 2019 — May 2020</div><div><h3>Undergraduate Researcher</h3><p>Temple University · Dr. Chiu Tan</p><p>Developed two iOS reminder applications with real-time Firebase synchronization for patients with cognitive disorders. Supported clinical trials and automated documentation using SwiftDoc and GitHub Actions.</p></div></div><div class="job"><div class="date">Jul 2018 — May 2019</div><div><h3>iOS Developer</h3><p>Electric Bluefish Productions</p><p>Built an enterprise iPadOS product catalog with Apple Pencil support, offline-first SQLite storage, REST synchronization and reusable UIKit architecture.</p></div></div></section>
-<section id="work"><div class="eyebrow">02 / Selected work</div><h2>Engineering in practice</h2><div class="filters" aria-label="Filter projects"><button class="btn filter" data-filter="all" aria-pressed="true">All</button><button class="btn filter" data-filter="cloud" aria-pressed="false">Cloud</button><button class="btn filter" data-filter="ml" aria-pressed="false">Machine learning</button><button class="btn filter" data-filter="mobile" aria-pressed="false">Mobile</button></div><div class="grid" id="projects"><article class="card" data-category="cloud"><div class="eyebrow">Enterprise / 01</div><h3>AWS Landing Zone automation</h3><p>Scalable governance and deployment validation across hundreds of AWS accounts, with automated compliance remediation.</p><span class="tag">AWS Config</span><span class="tag">Python</span><span class="tag">GitLab CI</span></article><article class="card" data-category="cloud"><div class="eyebrow">Enterprise / 02</div><h3>Centralized observability</h3><p>Multi-account log ingestion architecture connecting CloudWatch to Splunk through Kinesis Data Firehose.</p><span class="tag">Firehose</span><span class="tag">Splunk</span></article><article class="card" data-category="cloud"><div class="eyebrow">Enterprise / 03</div><h3>Fleet patch automation</h3><p>Automated post-kernel-patch reboots across more than 1,000 EC2 instances using Systems Manager.</p><span class="tag">SSM</span><span class="tag">EC2</span></article><article class="card" data-category="ml mobile"><div class="eyebrow">Capstone / 04</div><h3>iASL Translator</h3><p>Camera-based American Sign Language translation app with backend ML inference, next-word prediction and text-to-speech.</p><span class="tag">Swift</span><span class="tag">ML inference</span></article><article class="card" data-category="mobile"><div class="eyebrow">Research / 05</div><h3>Cognitive care applications</h3><p>Two synchronized iOS reminder apps supporting clinical research into dementia and mild cognitive impairment.</p><span class="tag">Firebase</span><span class="tag">iOS</span></article><article class="card" data-category="mobile"><div class="eyebrow">Product / 06</div><h3>Offline-first product catalog</h3><p>Enterprise iPadOS application for product demonstrations and client notes at trade shows.</p><span class="tag">UIKit</span><span class="tag">SQLite</span></article></div></section>
-<section id="skills"><div class="eyebrow">03 / Toolkit</div><h2>Technical expertise</h2><div class="grid two"><div class="card"><h3>Cloud & infrastructure</h3><p>AWS · Azure · GCP · CloudFormation · AWS CDK · Docker · Ansible · Puppet · EC2 · Lambda · Systems Manager</p></div><div class="card"><h3>Software engineering</h3><p>Python · TypeScript · Java · C/C++ · SQL · Swift · REST APIs · GitLab CI/CD · GitHub Actions</p></div><div class="card"><h3>Machine learning</h3><p>PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Computer Vision · NLP</p></div><div class="card"><h3>Mobile development</h3><p>SwiftUI · UIKit · Xcode · Firebase · SQLite · GRDB</p></div></div></section>
-<section id="education"><div class="eyebrow">04 / Education & research</div><h2>Always learning.</h2><div class="grid two"><div class="card"><div class="date">2024 — 2026</div><h3>M.S. Applied Machine Learning</h3><p>University of Maryland, College Park</p><p>Deep learning, computer vision, NLP, big data systems and cloud computing.</p></div><div class="card"><div class="date">2016 — 2020</div><h3>B.S. Computer Science</h3><p>Temple University, Philadelphia</p></div></div><h3 style="margin-top:32px">Selected publications</h3><div class="grid two"><div class="card"><h3>Remind Me to Remember</h3><p>A pilot study of a novel smartphone reminder application for older adults with dementia and mild cognitive impairment.</p><span class="tag">Taylor & Francis · 2020</span></div><div class="card"><h3>SmartPrompt Reminder Application</h3><p>Improves Everyday Task Completion and Reduces Inefficient Behaviors.</p><span class="tag">Oxford University Press · 2020</span></div></div><p>AWS Certified Solutions Architect – Associate (2021–2024; expired).</p></section><section id="contact"><div class="eyebrow">05 / Connect</div><h2>Let's build something.</h2><p>Interested in cloud infrastructure, platform engineering, software engineering or applied ML opportunities.</p><div class="actions"><a class="btn primary" href="https://linkedin.com/in/likhongomes">LinkedIn ↗</a><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a></div></section><footer>© 2026 Likhon Gomes · Built with HTML, CSS & JavaScript.</footer></main><script>const theme=document.querySelector('#theme');theme.addEventListener('click',()=>{const light=document.body.classList.toggle('light');theme.textContent=light?'☾':'☀';theme.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme')});document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('#projects article').forEach(c=>c.hidden=b.dataset.filter!=='all'&&!c.dataset.category.split(' ').includes(b.dataset.filter))}));</script></body></html>
+}</pre
+          >
+        </div>
+      </div>
+      <section id="experience">
+        <div class="eyebrow">01 / Career</div>
+        <h2>Professional experience</h2>
+        <div class="job">
+          <div class="date">Jun 2020 — Present</div>
+          <div>
+            <h3>Senior Cloud Engineer · Platform & Infrastructure</h3>
+            <p>Lincoln Financial Group</p>
+            <ul>
+              <li>
+                Built automated AWS Config guardrails and remediation workflows
+                across 300+ accounts.
+              </li>
+              <li>
+                Reduced Landing Zone regression testing from several hours to
+                under one hour.
+              </li>
+              <li>
+                Developed reusable AWS CDK constructs and GitLab CI/CD pipelines
+                for CloudFormation deployments.
+              </li>
+              <li>
+                Centralized CloudWatch logs in Splunk using Kinesis Data
+                Firehose and enabled cost anomaly detection across Landing Zone
+                accounts.
+              </li>
+              <li>
+                Automated post-patch reboots across 1,000+ EC2 instances and
+                supported production incident response.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <div class="date">Aug 2019 — May 2020</div>
+          <div>
+            <h3>Undergraduate Researcher</h3>
+            <p>Temple University · Dr. Chiu Tan</p>
+            <p>
+              Developed two iOS reminder applications with real-time Firebase
+              synchronization for patients with cognitive disorders. Supported
+              clinical trials and automated documentation using SwiftDoc and
+              GitHub Actions.
+            </p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="date">Jul 2018 — May 2019</div>
+          <div>
+            <h3>iOS Developer</h3>
+            <p>Electric Bluefish Productions</p>
+            <p>
+              Built an enterprise iPadOS product catalog with Apple Pencil
+              support, offline-first SQLite storage, REST synchronization and
+              reusable UIKit architecture.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="eyebrow">02 / Selected work</div>
+        <h2>Engineering in practice</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button class="btn filter" data-filter="all" aria-pressed="true">
+            All</button
+          ><button class="btn filter" data-filter="cloud" aria-pressed="false">
+            Cloud</button
+          ><button class="btn filter" data-filter="ml" aria-pressed="false">
+            Machine learning</button
+          ><button class="btn filter" data-filter="mobile" aria-pressed="false">
+            Mobile
+          </button>
+        </div>
+        <div class="grid" id="projects">
+          <article class="card" data-category="cloud">
+            <div class="eyebrow">Enterprise / 01</div>
+            <h3>AWS Landing Zone automation</h3>
+            <p>
+              Scalable governance and deployment validation across hundreds of
+              AWS accounts, with automated compliance remediation.
+            </p>
+            <span class="tag">AWS Config</span><span class="tag">Python</span
+            ><span class="tag">GitLab CI</span>
+          </article>
+          <article class="card" data-category="cloud">
+            <div class="eyebrow">Enterprise / 02</div>
+            <h3>Centralized observability</h3>
+            <p>
+              Multi-account log ingestion architecture connecting CloudWatch to
+              Splunk through Kinesis Data Firehose.
+            </p>
+            <span class="tag">Firehose</span><span class="tag">Splunk</span>
+          </article>
+          <article class="card" data-category="cloud">
+            <div class="eyebrow">Enterprise / 03</div>
+            <h3>Fleet patch automation</h3>
+            <p>
+              Automated post-kernel-patch reboots across more than 1,000 EC2
+              instances using Systems Manager.
+            </p>
+            <span class="tag">SSM</span><span class="tag">EC2</span>
+          </article>
+          <article class="card" data-category="ml mobile">
+            <div class="eyebrow">Capstone / 04</div>
+            <h3>iASL Translator</h3>
+            <p>
+              Camera-based American Sign Language translation app with backend
+              ML inference, next-word prediction and text-to-speech.
+            </p>
+            <span class="tag">Swift</span><span class="tag">ML inference</span>
+          </article>
+          <article class="card" data-category="mobile">
+            <div class="eyebrow">Research / 05</div>
+            <h3>Cognitive care applications</h3>
+            <p>
+              Two synchronized iOS reminder apps supporting clinical research
+              into dementia and mild cognitive impairment.
+            </p>
+            <span class="tag">Firebase</span><span class="tag">iOS</span>
+          </article>
+          <article class="card" data-category="mobile">
+            <div class="eyebrow">Product / 06</div>
+            <h3>Offline-first product catalog</h3>
+            <p>
+              Enterprise iPadOS application for product demonstrations and
+              client notes at trade shows.
+            </p>
+            <span class="tag">UIKit</span><span class="tag">SQLite</span>
+          </article>
+        </div>
+      </section>
+      <section id="skills">
+        <div class="eyebrow">03 / Toolkit</div>
+        <h2>Technical expertise</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Cloud & infrastructure</h3>
+            <p>
+              AWS · Azure · GCP · CloudFormation · AWS CDK · Docker · Ansible ·
+              Puppet · EC2 · Lambda · Systems Manager
+            </p>
+          </div>
+          <div class="card">
+            <h3>Software engineering</h3>
+            <p>
+              Python · TypeScript · Java · C/C++ · SQL · Swift · REST APIs ·
+              GitLab CI/CD · GitHub Actions
+            </p>
+          </div>
+          <div class="card">
+            <h3>Machine learning</h3>
+            <p>
+              PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Computer
+              Vision · NLP
+            </p>
+          </div>
+          <div class="card">
+            <h3>Mobile development</h3>
+            <p>SwiftUI · UIKit · Xcode · Firebase · SQLite · GRDB</p>
+          </div>
+        </div>
+      </section>
+      <section id="education">
+        <div class="eyebrow">04 / Education & research</div>
+        <h2>Always learning.</h2>
+        <div class="grid two">
+          <div class="card">
+            <div class="date">2024 — 2026</div>
+            <h3>M.S. Applied Machine Learning</h3>
+            <p>University of Maryland, College Park</p>
+            <p>
+              Deep learning, computer vision, NLP, big data systems and cloud
+              computing.
+            </p>
+          </div>
+          <div class="card">
+            <div class="date">2016 — 2020</div>
+            <h3>B.S. Computer Science</h3>
+            <p>Temple University, Philadelphia</p>
+          </div>
+        </div>
+        <h3 style="margin-top: 32px">Selected publications</h3>
+        <div class="grid two">
+          <a
+            class="card"
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7854961/"
+          >
+            <h3>Remind Me to Remember</h3>
+            <p>
+              A pilot study of a novel smartphone reminder application for older
+              adults with dementia and mild cognitive impairment.
+            </p>
+            <span class="tag">Taylor & Francis · 2020</span>
+          </a>
+          <a
+            class="card"
+            href="https://pubmed.ncbi.nlm.nih.gov/32684106/"
+          >
+            <h3>SmartPrompt Reminder Application</h3>
+            <p>
+              Improves Everyday Task Completion and Reduces Inefficient
+              Behaviors.
+            </p>
+            <span class="tag">Oxford University Press · 2020</span>
+          </a>
+        </div>
+        <p>
+          AWS Certified Solutions Architect – Associate (2021–2024; expired).
+        </p>
+      </section>
+      <section id="contact">
+        <div class="eyebrow">05 / Connect</div>
+        <h2>Let's build something.</h2>
+        <p>
+          Interested in cloud infrastructure, platform engineering, software
+          engineering or applied ML opportunities.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="https://linkedin.com/in/likhongomes"
+            >LinkedIn ↗</a
+          ><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a>
+        </div>
+      </section>
+      <footer>© 2026 Likhon Gomes · Built with HTML, CSS & JavaScript.</footer>
+    </main>
+    <script>
+      const theme = document.querySelector("#theme");
+      theme.addEventListener("click", () => {
+        const light = document.body.classList.toggle("light");
+        theme.textContent = light ? "☾" : "☀";
+        theme.setAttribute(
+          "aria-label",
+          light ? "Switch to dark theme" : "Switch to light theme",
+        );
+      });
+      document.querySelectorAll(".filter").forEach((b) =>
+        b.addEventListener("click", () => {
+          document
+            .querySelectorAll(".filter")
+            .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+          document
+            .querySelectorAll("#projects article")
+            .forEach(
+              (c) =>
+                (c.hidden =
+                  b.dataset.filter !== "all" &&
+                  !c.dataset.category.split(" ").includes(b.dataset.filter)),
+            );
+        }),
+      );
+    </script>
+  </body>
+</html>
