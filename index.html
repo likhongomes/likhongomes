@@ -619,7 +619,11 @@
             </p>
             <span class="tag">SSM</span><span class="tag">EC2</span>
           </article>
-          <article class="card" data-category="ml mobile">
+          <a
+            class="card"
+            data-category="ml mobile"
+            href="https://easychair.org/publications/paper/QF38/open"
+          >
             <div class="eyebrow">Capstone / 04</div>
             <h3>iASL Translator</h3>
             <p>
@@ -627,7 +631,7 @@
               ML inference, next-word prediction and text-to-speech.
             </p>
             <span class="tag">Swift</span><span class="tag">ML inference</span>
-          </article>
+          </a>
           <article class="card" data-category="mobile">
             <div class="eyebrow">Research / 05</div>
             <h3>Cognitive care applications</h3>
@@ -764,7 +768,7 @@
             .querySelectorAll(".filter")
             .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
           document
-            .querySelectorAll("#projects article")
+            .querySelectorAll("#projects [data-category]")
             .forEach(
               (c) =>
                 (c.hidden =
