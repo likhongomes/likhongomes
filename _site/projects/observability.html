@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Multi-account log ingestion architecture connecting CloudWatch to Splunk through Kinesis Data Firehose."
+    />
+    <title>Enterprise Observability &amp; Centralized Logging Platform | Likhon Gomes</title>
+    <script>
+      try {
+        const t = localStorage.getItem("portfolio-theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="../portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="../index.html">LG<span>.</span></a>
+        <a href="../index.html#work">← Selected work</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="case-study">
+        <div>
+          <div class="eyebrow">Enterprise / 02</div>
+          <h1>Enterprise Observability &amp; Centralized Logging Platform</h1>
+          <p class="lead">Multi-account log ingestion architecture connecting CloudWatch to Splunk through Kinesis Data Firehose.</p>
+          
+            <span class="tag">Amazon Data Firehose</span>
+          
+            <span class="tag">CloudWatch</span>
+          
+            <span class="tag">S3</span>
+          
+            <span class="tag">SQS</span>
+          
+            <span class="tag">Splunk</span>
+          
+            <span class="tag">AWS KMS</span>
+          
+            <span class="tag">IAM</span>
+          
+            <span class="tag">CloudFormation StackSets</span>
+          
+          <h2 id="how-it-works">How it works</h2>
+
+<p>• Led the architecture, development, and delivery of a centralized logging platform across 300+ AWS accounts and multiple AWS regions,
+collaborating with a cross-functional engineering partner to enable enterprise-wide observability.</p>
+
+<p>• Designed and deployed approximately 4,800 Amazon Data Firehose delivery streams using CloudFormation StackSets and AWS Landing Zone
+pipelines to automate distributed log ingestion.</p>
+
+<p>• Engineered an event-driven logging architecture leveraging Amazon S3 event notifications and SQS to enable asynchronous log ingestion into
+Splunk for centralized querying and analysis.</p>
+
+<p>• Developed reusable CloudFormation templates for CloudWatch Logs subscription filters, enabling developers to independently onboard
+application logs without provisioning custom ingestion infrastructure.</p>
+
+<p>• Implemented AWS KMS encryption and resource-specific, least-privilege IAM policies to secure log storage and access across AWS
+environments.</p>
+
+<p>• Implemented retry mechanisms and dead-letter queues (DLQs) to improve fault tolerance and facilitate recovery from log processing failures.</p>
+
+<p>• Established CloudWatch monitoring for log delivery performance and pipeline health, supporting proactive troubleshooting and operational
+reliability.</p>
+
+        </div>
+        
+          <div class="project-info">
+            <div class="eyebrow">Workflow</div>
+            
+              
+              <a class="workflow-image" href="/asset/observability.png">
+                <img src="/asset/observability.png" alt="CloudWatch Logs flow through Firehose to encrypted S3. Splunk polls SQS for notifications and retrieves logs from S3." />
+                Open full-size diagram
+              </a>
+            
+          </div>
+        
+      </section>
+      
+      
+        
+      
+        
+          
+          
+          <footer>
+            <a href="/projects/fleet-patching.html">Next project · Cloud Security &amp; Compliance Automation →</a>
+          </footer>
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    </main>
+    
+  </body>
+</html>

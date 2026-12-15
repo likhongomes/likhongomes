@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Enterprise iPadOS application for product demonstrations and client notes at trade shows."
+    />
+    <title>Offline-first product catalog | Likhon Gomes</title>
+    <script>
+      try {
+        const t = localStorage.getItem("portfolio-theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="../portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="../index.html">LG<span>.</span></a>
+        <a href="../index.html#work">← Selected work</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="case-study">
+        <div>
+          <div class="eyebrow">Enterprise / 05</div>
+          <h1>Offline-first product catalog</h1>
+          <p class="lead">Enterprise iPadOS application for product demonstrations and client notes at trade shows.</p>
+          
+            <span class="tag">Swift</span>
+          
+            <span class="tag">UIKit</span>
+          
+            <span class="tag">GRDB</span>
+          
+            <span class="tag">SQLite</span>
+          
+            <span class="tag">URLSession</span>
+          
+            <span class="tag">REST APIs</span>
+          
+            <span class="tag">PencilKit</span>
+          
+          <h2 id="the-project">The project</h2>
+
+<ul>
+  <li>Developed an enterprise iPadOS product catalog application for trade shows and conferences, enabling sales representatives to showcase products and capture client feedback.</li>
+  <li>Designed and implemented the user interface and navigation programmatically using Swift and UIKit.</li>
+  <li>Built an offline-first data architecture using GRDB (SQLite) for local persistence and URLSession for REST API integration, automatically synchronizing data upon network reconnection.</li>
+  <li>Integrated Apple Pencil support through a non-destructive annotation layer, allowing users to save and revisit handwritten notes over product information without modifying the underlying product records.</li>
+</ul>
+
+        </div>
+        
+          <div class="project-info">
+            <div class="eyebrow">Workflow</div>
+            
+              <pre><code class="language-mermaid">%%{init: {&quot;theme&quot;:&quot;base&quot;,&quot;themeVariables&quot;:{&quot;primaryColor&quot;:&quot;#002849&quot;,&quot;primaryTextColor&quot;:&quot;#99cfff&quot;,&quot;primaryBorderColor&quot;:&quot;#1b3c56&quot;,&quot;lineColor&quot;:&quot;#aaa&quot;,&quot;edgeLabelBackground&quot;:&quot;#00111e&quot;,&quot;fontFamily&quot;:&quot;Arial&quot;},&quot;flowchart&quot;:{&quot;htmlLabels&quot;:true,&quot;curve&quot;:&quot;bumpY&quot;,&quot;nodeSpacing&quot;:40,&quot;rankSpacing&quot;:44}}}%%
+flowchart TD
+    Server(&quot;Remote Server&quot;) &lt;--&gt; API(&quot;URLSession / REST API&quot;)
+    API &lt;--&gt; Sync(&quot;Data Synchronization&quot;)
+    Sync &lt;--&gt; DB[(&quot;GRDB / SQLite&quot;)]
+    DB --&gt; UI(&quot;Product Catalog UI&quot;)
+
+    Spacer[&quot; &quot;] ~~~ Pencil(&quot;Apple Pencil&quot;)
+    Pencil --&gt; Layer(&quot;Annotation Layer&quot;)
+    Layer &lt;--&gt; Notes[(&quot;Saved Annotations&quot;)]
+    Notes ~~~ UI
+    Layer -. Overlay .-&gt; UI
+
+    style Spacer fill:none,stroke:none
+    classDef component fill:#002849,stroke:#1b3c56,color:#99cfff
+    class Server,API,Sync,DB,UI,Pencil,Layer,Notes component
+</code></pre>
+            
+          </div>
+        
+      </section>
+      
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+          
+          
+          <footer>
+            <a href="/projects/color-assistant.html">Next project · Color Assistant — Color Identification for Accessibility →</a>
+          </footer>
+        
+      
+        
+      
+    </main>
+    
+      <script type="module">
+        import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs";
+        mermaid.initialize({ startOnLoad: false, theme: "neutral" });
+        for (const code of document.querySelectorAll("pre > code.language-mermaid")) {
+          const diagram = document.createElement("div");
+          diagram.className = "mermaid";
+          diagram.textContent = code.textContent;
+          code.parentElement.replaceWith(diagram);
+        }
+        await mermaid.run();
+      </script>
+    
+  </body>
+</html>

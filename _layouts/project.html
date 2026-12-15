@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="{{ page.summary | escape }}"
+    />
+    <title>{{ page.title | escape }} | Likhon Gomes</title>
+    <script>
+      try {
+        const t = localStorage.getItem("portfolio-theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="../portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="../index.html">LG<span>.</span></a>
+        <a href="../index.html#work">← Selected work</a>
+      </nav>
+    </header>
+    <main class="wrap">
+      <section class="case-study">
+        <div>
+          <div class="eyebrow">{{ page.label | escape }}</div>
+          <h1>{{ page.title | escape }}</h1>
+          <p class="lead">{{ page.summary | escape }}</p>
+          {% for technology in page.technologies %}
+            <span class="tag">{{ technology | escape }}</span>
+          {% endfor %}
+          {{ content }}
+        </div>
+        {% if page.workflow and page.workflow != empty %}
+          <div class="project-info">
+            <div class="eyebrow">Workflow</div>
+            {% if page.workflow.mermaid %}
+              <pre><code class="language-mermaid">{{ page.workflow.mermaid | escape }}</code></pre>
+            {% elsif page.workflow.image %}
+              {% assign diagram = page.workflow.image | relative_url | escape %}
+              <a class="workflow-image" href="{{ diagram }}">
+                <img src="{{ diagram }}" alt="{{ page.workflow.alt | escape }}" />
+                Open full-size diagram
+              </a>
+            {% else %}
+              <ol class="flow" aria-label="Project workflow">
+                {% for step in page.workflow %}
+                  <li>{{ step | escape }}</li>
+                {% endfor %}
+              </ol>
+            {% endif %}
+          </div>
+        {% endif %}
+      </section>
+      {% assign projects = site.pages | where: "layout", "project" | sort: "order" %}
+      {% for project in projects %}
+        {% if project.url == page.url %}
+          {% assign next_index = forloop.index | modulo: projects.size %}
+          {% assign following = projects[next_index] %}
+          <footer>
+            <a href="{{ following.url | relative_url }}">Next project · {{ following.title | escape }} →</a>
+          </footer>
+        {% endif %}
+      {% endfor %}
+    </main>
+    {% if page.workflow.mermaid or content contains 'language-mermaid' %}
+      <script type="module">
+        import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.esm.min.mjs";
+        mermaid.initialize({ startOnLoad: false, theme: "neutral" });
+        for (const code of document.querySelectorAll("pre > code.language-mermaid")) {
+          const diagram = document.createElement("div");
+          diagram.className = "mermaid";
+          diagram.textContent = code.textContent;
+          code.parentElement.replaceWith(diagram);
+        }
+        await mermaid.run();
+      </script>
+    {% endif %}
+  </body>
+</html>

@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Likhon Gomes — Cloud, Platform and Software Engineer. Enterprise infrastructure, applied machine learning and mobile development."
+    />
+    <title>Likhon Gomes | Engineer</title>
+    <script>
+      try {
+        const t = localStorage.getItem("portfolio-theme");
+        if (t === "light" || t === "dark")
+          document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="logo" href="#home">LG<span>.</span></a>
+        <div class="links">
+          <a href="#experience">Experience</a><a href="#work">Work</a
+          ><a href="#skills">Skills</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a
+          ><select class="theme" id="theme" aria-label="Color theme">
+            <option value="system">System</option>
+            <option value="light">Light</option>
+            <option value="dark">Dark</option>
+          </select>
+        </div>
+      </nav>
+    </header>
+    <main class="wrap" id="home">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Cloud / Platform / Software Engineering</div>
+          <h1>Likhon<br />Gomes<span style="color: var(--accent)">.</span></h1>
+          <p class="lead">
+            I build reliable infrastructure, automate complex systems, and turn
+            ideas into software.
+          </p>
+          <p>
+            Senior cloud engineer with 6+ years of experience and an M.S. in
+            Applied Machine Learning. Bridging enterprise infrastructure,
+            intelligent systems and mobile development.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore my work ↗</a
+            ><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a
+            ><button class="btn" onclick="window.print()">
+              Print portfolio
+            </button>
+          </div>
+        </div>
+        <figure class="portrait">
+          <button
+            type="button"
+            class="photo-flip"
+            id="photoFlip"
+            aria-label="Show recent photo"
+            aria-pressed="false"
+          >
+            <span class="photo-inner"
+              ><span class="photo-face photo-front"
+                ><img
+                  src="asset/childhood.JPG"
+                  alt="Childhood photo with a computer"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'childhood-placeholder.svg';
+                  " /></span
+              ><span class="photo-face photo-back"
+                ><img
+                  src="asset/recent.JPG"
+                  alt="Recent portrait of Likhon Gomes"
+                  onerror="
+                    this.onerror = null;
+                    this.src = 'recent-placeholder.svg';
+                  " /></span
+            ></span>
+          </button>
+          <figcaption>
+            <span id="photoCaption">Where it all began</span> · Click to flip
+          </figcaption>
+        </figure>
+      </div>
+      <section id="experience">
+        <div class="eyebrow">01 / Career</div>
+        <h2>Professional experience</h2>
+        <div class="job">
+          <div class="date">Jun 2020 — Present</div>
+          <div>
+            <h3>Senior Cloud Engineer · Platform & Infrastructure</h3>
+            <p>Lincoln Financial Group</p>
+            <ul>
+              <li>
+                Built automated AWS Config guardrails and remediation workflows
+                across 300+ accounts.
+              </li>
+              <li>
+                Reduced Landing Zone regression testing from several hours to
+                under one hour.
+              </li>
+              <li>
+                Developed reusable AWS CDK constructs and GitLab CI/CD pipelines
+                for CloudFormation deployments.
+              </li>
+              <li>
+                Centralized CloudWatch logs in Splunk using Kinesis Data
+                Firehose and enabled cost anomaly detection across Landing Zone
+                accounts.
+              </li>
+              <li>
+                Automated post-patch reboots across 1,000+ EC2 instances and
+                supported production incident response.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <div class="date">Aug 2019 — May 2020</div>
+          <div>
+            <h3>Undergraduate Researcher</h3>
+            <p>Temple University · Dr. Chiu Tan</p>
+            <p>
+              Developed two iOS reminder applications with real-time Firebase
+              synchronization for patients with cognitive disorders. Supported
+              clinical trials and automated documentation using SwiftDoc and
+              GitHub Actions.
+            </p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="date">Jul 2018 — May 2019</div>
+          <div>
+            <h3>iOS Developer</h3>
+            <p>Electric Bluefish Productions</p>
+            <p>
+              Built an enterprise iPadOS product catalog with Apple Pencil
+              support, offline-first SQLite storage, REST synchronization and
+              reusable UIKit architecture.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="eyebrow">02 / Selected work</div>
+        <h2>Engineering in practice</h2>
+        <div class="filters" aria-label="Filter projects">
+          <button class="btn filter" data-filter="all" aria-pressed="true">
+            All</button
+          ><button class="btn filter" data-filter="cloud" aria-pressed="false">
+            Cloud</button
+          ><button class="btn filter" data-filter="ml" aria-pressed="false">
+            Machine learning</button
+          ><button class="btn filter" data-filter="mobile" aria-pressed="false">
+            Mobile
+          </button>
+        </div>
+        <div class="grid" id="projects">
+          
+          
+            <a class="card" data-category="cloud" href="/projects/landing-zone.html">
+              <div class="eyebrow">Enterprise / 01</div>
+              <h3>AWS Landing Zone Regression Testing &amp; Infrastructure Validation Platform</h3>
+              <p>Scalable governance and deployment validation across hundreds of AWS accounts, with automated compliance remediation.</p>
+              
+                <span class="tag">Python</span>
+              
+                <span class="tag">AWS</span>
+              
+                <span class="tag">GitLab CI/CD</span>
+              
+                <span class="tag">CloudFormation</span>
+              
+                <span class="tag">Amazon ECS</span>
+              
+                <span class="tag">Ansible</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="cloud" href="/projects/observability.html">
+              <div class="eyebrow">Enterprise / 02</div>
+              <h3>Enterprise Observability &amp; Centralized Logging Platform</h3>
+              <p>Multi-account log ingestion architecture connecting CloudWatch to Splunk through Kinesis Data Firehose.</p>
+              
+                <span class="tag">Amazon Data Firehose</span>
+              
+                <span class="tag">CloudWatch</span>
+              
+                <span class="tag">S3</span>
+              
+                <span class="tag">SQS</span>
+              
+                <span class="tag">Splunk</span>
+              
+                <span class="tag">AWS KMS</span>
+              
+                <span class="tag">IAM</span>
+              
+                <span class="tag">CloudFormation StackSets</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="cloud" href="/projects/fleet-patching.html">
+              <div class="eyebrow">Enterprise / 03</div>
+              <h3>Cloud Security &amp; Compliance Automation</h3>
+              <p>Automated post-kernel-patch reboots across more than 1,000 EC2 instances using Systems Manager.</p>
+              
+                <span class="tag">Python</span>
+              
+                <span class="tag">AWS Config</span>
+              
+                <span class="tag">Lambda</span>
+              
+                <span class="tag">AWS CDK</span>
+              
+                <span class="tag">CloudFormation StackSets</span>
+              
+                <span class="tag">Amazon SageMaker</span>
+              
+                <span class="tag">AWS KMS</span>
+              
+                <span class="tag">CloudWatch</span>
+              
+                <span class="tag">Splunk</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="ml mobile" href="/projects/iasl.html">
+              <div class="eyebrow">Undergraduate Capstone / 04</div>
+              <h3>iASL Translator- American Sign Language Translator</h3>
+              <p>Camera-based American Sign Language translation app with backend ML inference, next-word prediction and text-to-speech.</p>
+              
+                <span class="tag">iOS</span>
+              
+                <span class="tag">Swift</span>
+              
+                <span class="tag">SwiftUI</span>
+              
+                <span class="tag">Cocoapods</span>
+              
+                <span class="tag">CoreML</span>
+              
+                <span class="tag">Python</span>
+              
+                <span class="tag">PyTorch</span>
+              
+                <span class="tag">RestAPI</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="cloud" href="/projects/cost-optimization.html">
+              <div class="eyebrow">Enterprise / 04</div>
+              <h3>AWS Cost Anomaly Detection — Cloud Cost Optimization</h3>
+              <p>Enterprise Cloud Infrastructure | FinOps &amp; Cost Optimization</p>
+              
+                <span class="tag">AWS Cost Anomaly Detection</span>
+              
+                <span class="tag">AWS Landing Zone</span>
+              
+                <span class="tag">Cloudformation</span>
+              
+                <span class="tag">Infrastructure as Code</span>
+              
+                <span class="tag">FinOps</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="mobile" href="/projects/Voyager-App.html">
+              <div class="eyebrow">Personal / 05</div>
+              <h3>Voyager App</h3>
+              <p>Camera-based American Sign Language translation app with backend ML inference, next-word prediction and text-to-speech.</p>
+              
+                <span class="tag">iOS</span>
+              
+                <span class="tag">Swift</span>
+              
+                <span class="tag">SwiftUI</span>
+              
+                <span class="tag">Swift Package Manager</span>
+              
+                <span class="tag">MapKit</span>
+              
+                <span class="tag">WeatherAPI</span>
+              
+                <span class="tag">Firebase</span>
+              
+                <span class="tag">Firestore</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="mobile" href="/projects/cognitive-care.html">
+              <div class="eyebrow">Research / 05</div>
+              <h3>Cognitive care applications</h3>
+              <p>Two synchronized iOS reminder apps supporting clinical research into dementia and mild cognitive impairment.</p>
+              
+                <span class="tag">Firebase</span>
+              
+                <span class="tag">iOS</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="mobile" href="/projects/product-catalog.html">
+              <div class="eyebrow">Enterprise / 05</div>
+              <h3>Offline-first product catalog</h3>
+              <p>Enterprise iPadOS application for product demonstrations and client notes at trade shows.</p>
+              
+                <span class="tag">Swift</span>
+              
+                <span class="tag">UIKit</span>
+              
+                <span class="tag">GRDB</span>
+              
+                <span class="tag">SQLite</span>
+              
+                <span class="tag">URLSession</span>
+              
+                <span class="tag">REST APIs</span>
+              
+                <span class="tag">PencilKit</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+            <a class="card" data-category="mobile" href="/projects/color-assistant.html">
+              <div class="eyebrow">Undergraduate Project / 05</div>
+              <h3>Color Assistant — Color Identification for Accessibility</h3>
+              <p>Camera-based color identification app for accessibility.</p>
+              
+                <span class="tag">iOS</span>
+              
+                <span class="tag">Swift</span>
+              
+                <span class="tag">UIKit</span>
+              
+                <span class="tag">AVFoundation</span>
+              
+                <span class="tag">Grand Central Dispatch</span>
+              
+                <span class="tag">Image Processing</span>
+              
+                <span class="tag">Auto Layout</span>
+              
+              <span class="view-project">View project →</span>
+            </a>
+          
+        </div>
+      </section>
+      <section id="skills">
+        <div class="eyebrow">03 / Toolkit</div>
+        <h2>Technical expertise</h2>
+        <div class="grid two">
+          <div class="card">
+            <h3>Cloud & infrastructure</h3>
+            <p>
+              AWS · Azure · GCP · CloudFormation · AWS CDK · Docker · Ansible ·
+              Puppet · EC2 · Lambda · Systems Manager
+            </p>
+          </div>
+          <div class="card">
+            <h3>Software engineering</h3>
+            <p>
+              Python · TypeScript · Java · C/C++ · SQL · Swift · REST APIs ·
+              GitLab CI/CD · GitHub Actions
+            </p>
+          </div>
+          <div class="card">
+            <h3>Machine learning</h3>
+            <p>
+              PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Computer
+              Vision · NLP
+            </p>
+          </div>
+          <div class="card">
+            <h3>Mobile development</h3>
+            <p>SwiftUI · UIKit · Xcode · Firebase · SQLite · GRDB</p>
+          </div>
+        </div>
+      </section>
+      <section id="education">
+        <div class="eyebrow">04 / Education & research</div>
+        <h2>Always learning.</h2>
+        <div class="grid two">
+          <div class="card">
+            <div class="date">2024 — 2026</div>
+            <h3>M.S. Applied Machine Learning</h3>
+            <p>University of Maryland, College Park</p>
+            <p>
+              Deep learning, computer vision, NLP, big data systems and cloud
+              computing.
+            </p>
+          </div>
+          <div class="card">
+            <div class="date">2016 — 2020</div>
+            <h3>B.S. Computer Science</h3>
+            <p>Temple University, Philadelphia</p>
+          </div>
+        </div>
+        <h3 style="margin-top: 32px">Selected publications</h3>
+        <div class="grid two">
+          <a
+            class="card"
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7854961/"
+          >
+            <h3>Remind Me to Remember</h3>
+            <p>
+              A pilot study of a novel smartphone reminder application for older
+              adults with dementia and mild cognitive impairment.
+            </p>
+            <span class="tag">Taylor & Francis · 2020</span>
+          </a>
+          <a
+            class="card"
+            href="https://pubmed.ncbi.nlm.nih.gov/32684106/"
+          >
+            <h3>SmartPrompt Reminder Application</h3>
+            <p>
+              Improves Everyday Task Completion and Reduces Inefficient
+              Behaviors.
+            </p>
+            <span class="tag">Oxford University Press · 2020</span>
+          </a>
+        </div>
+        <p>
+          AWS Certified Solutions Architect – Associate (2021–2024; expired).
+        </p>
+      </section>
+      <section id="contact">
+        <div class="eyebrow">05 / Connect</div>
+        <h2>Let's build something.</h2>
+        <p>
+          Interested in cloud infrastructure, platform engineering, software
+          engineering or applied ML opportunities.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="https://linkedin.com/in/likhongomes"
+            >LinkedIn ↗</a
+          ><a class="btn" href="https://github.com/likhongomes">GitHub ↗</a>
+        </div>
+      </section>
+      <footer>© 2026 Likhon Gomes · Built with HTML, CSS & JavaScript.</footer>
+    </main>
+    <script>
+      const theme = document.querySelector("#theme");
+      const root = document.documentElement;
+      theme.value = root.dataset.theme || "system";
+      theme.addEventListener("change", () => {
+        const choice = theme.value;
+        if (choice === "system") {
+          delete root.dataset.theme;
+        } else {
+          root.dataset.theme = choice;
+        }
+        try {
+          if (choice === "system") localStorage.removeItem("portfolio-theme");
+          else localStorage.setItem("portfolio-theme", choice);
+        } catch (e) {}
+      });
+      document.querySelectorAll(".filter").forEach((b) =>
+        b.addEventListener("click", () => {
+          document
+            .querySelectorAll(".filter")
+            .forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+          document
+            .querySelectorAll("#projects [data-category]")
+            .forEach(
+              (c) =>
+                (c.hidden =
+                  b.dataset.filter !== "all" &&
+                  !c.dataset.category.split(" ").includes(b.dataset.filter)),
+            );
+        }),
+      );
+    </script>
+    <script>
+      (() => {
+        const card = document.getElementById("photoFlip"),
+          caption = document.getElementById("photoCaption");
+        let flipped = false;
+        function show(value) {
+          flipped = value;
+          card.classList.toggle("flipped", value);
+          card.setAttribute("aria-pressed", String(value));
+          card.setAttribute(
+            "aria-label",
+            value ? "Show childhood photo" : "Show recent photo",
+          );
+          caption.textContent = value
+            ? "Likhon Gomes · Engineer"
+            : "Where it all began";
+        }
+        let timer;
+        function start() {
+          timer = setTimeout(() => show(true), 1000);
+        }
+        if (document.readyState === "complete") start();
+        else window.addEventListener("load", start, { once: true });
+        card.addEventListener("click", () => {
+          clearTimeout(timer);
+          window.removeEventListener("load", start);
+          show(!flipped);
+        });
+      })();
+    </script>
+  </body>
+</html>
