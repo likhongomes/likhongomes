@@ -4,8 +4,8 @@ order: 1
 title: "Distributed AWS Infrastructure Regression Testing Framework"
 label: "Enterprise / 01"
 category: "cloud"
-summary: "I cut AWS Landing Zone regression testing time by more than 60%, bringing a full run across roughly 40 resource repositories down to under an hour."
-technologies: [Python, AWS, GitLab CI/CD, CloudFormation, Amazon EC2, Amazon ECS, AWS Fargate, Ansible, IAM, Amazon S3, Amazon RDS, AWS KMS]
+summary: "Led the architecture and development of a self-service AWS regression testing platform as the primary developer, coordinating engineering contributions across approximately 40 AWS resource types and implementing two layers of parallelization (GitLab CI matrix and Ansible asynchronous execution) to reduce runtime by over 60% and enable new test development within one business day."
+technologies: [Python, AWS, GitLab CI/CD, CloudFormation, Amazon EC2, Amazon ECS, AWS Fargate, Ansible, IAM, Amazon S3, Amazon RDS, AWS KMS, Asynchronous]
 workflow:
   mermaid: |
     %%{init: {"theme":"base","themeVariables":{"lineColor":"#94a3b8","fontFamily":"Arial","edgeLabelBackground":"#ffffff"},"flowchart":{"subGraphTitleMargin":{"top":4,"bottom":36},"nodeSpacing":20,"rankSpacing":40}}}%%
@@ -82,9 +82,11 @@ workflow:
 
 ## The challenge
 
-Engineers needed a way to check a single resource during development and run the full suite after a platform change. Both workflows needed to use the same deployment and cleanup logic across AWS accounts and Regions.
+Every AWS Landing Zone (ALZ) upgrade introduced the possibility of unintended changes to the developer experience. New or modified security guardrails, compliance policies, and infrastructure controls could inadvertently prevent developers from provisioning, configuring, or deleting AWS resources using existing deployment templates.
 
-The biggest opportunity to shorten the feedback cycle was the time spent waiting for AWS to provision resources. A single RDS test needed two database instances, each taking about 20 minutes to create. I looked for work that could run concurrently while preserving the order required by dependent resources.
+We needed a reliable and repeatable way to validate the Landing Zone after every upgrade by simulating real-world developer workflows. The objective was to ensure that developers could continue deploying and managing AWS resources without modifying their existing infrastructure code.
+
+To address this, I developed an automated regression testing framework that replicated the resource deployment and teardown lifecycle across multiple AWS accounts, Regions, and environments, enabling engineers to identify breaking changes before they reached production.
 
 ## System architecture
 
