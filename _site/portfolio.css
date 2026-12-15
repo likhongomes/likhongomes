@@ -529,3 +529,43 @@ select:focus-visible {
 .project-info:has(.mermaid) {
   padding: 16px;
 }
+.case-study table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.case-study :is(th, td) {
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--line);
+}
+.case-study td:last-child {
+  color: var(--accent);
+}
+.case-study .mermaid p {
+  color: inherit;
+}
+.project-report {
+  grid-column: 1 / -1;
+  width: min(100%, 80ch);
+  margin-inline: auto;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.project-report h3 {
+  margin-top: 28px;
+}
+.project-report td {
+  vertical-align: top;
+}
+.project-report td:last-child {
+  color: var(--muted);
+}
+.project-report td:first-child {
+  width: 30%;
+}
+.case-study ul {
+  padding-left: 1.3em;
+}
+.case-study ul > li + li {
+  margin-top: 10px;
+}

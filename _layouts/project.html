@@ -33,7 +33,8 @@
           {% for technology in page.technologies %}
             <span class="tag">{{ technology | escape }}</span>
           {% endfor %}
-          {{ content }}
+          {% assign sections = content | split: '<!-- report -->' %}
+          {{ sections.first }}
         </div>
         {% if page.workflow and page.workflow != empty %}
           <div class="project-info">
@@ -54,6 +55,9 @@
               </ol>
             {% endif %}
           </div>
+        {% endif %}
+        {% if sections.size > 1 %}
+          <article class="project-report">{{ sections.last }}</article>
         {% endif %}
       </section>
       {% assign projects = site.pages | where: "layout", "project" | sort: "order" %}
