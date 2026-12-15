@@ -2,7 +2,7 @@
 layout: "project"
 order: 5
 title: "Cognitive care applications"
-label: "Research / 05"
+label: "Research"
 category: "mobile"
 summary: "Two synchronized iOS reminder apps supporting clinical research into dementia and mild cognitive impairment."
 technologies: ["Firebase", "iOS"]

@@ -2,7 +2,7 @@
 layout: "project"
 order: 4
 title: "iASL Translator- American Sign Language Translator"
-label: "Undergraduate Capstone / 04"
+label: "Undergraduate Capstone"
 category: "ml mobile"
 summary: "Camera-based American Sign Language translation app with backend ML inference, next-word prediction and text-to-speech."
 technologies: [iOS, Swift, SwiftUI, Cocoapods, CoreML, Python, PyTorch, RestAPI]

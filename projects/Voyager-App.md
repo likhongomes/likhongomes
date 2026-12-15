@@ -2,7 +2,7 @@
 layout: "project"
 order: 5
 title: "Voyager App"
-label: "Personal / 05"
+label: "Personal"
 category: "mobile"
 summary: "Camera-based American Sign Language translation app with backend ML inference, next-word prediction and text-to-speech."
 technologies: [iOS, Swift, SwiftUI, Swift Package Manager, MapKit, WeatherAPI, Firebase, Firestore]

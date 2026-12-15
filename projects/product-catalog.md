@@ -2,7 +2,7 @@
 layout: "project"
 order: 6
 title: "Offline-first product catalog"
-label: "Enterprise / 05"
+label: "Enterprise / 06"
 category: "mobile"
 summary: "Enterprise iPadOS application for product demonstrations and client notes at trade shows."
 technologies: [Swift, UIKit, GRDB, SQLite, URLSession, REST APIs, PencilKit]
